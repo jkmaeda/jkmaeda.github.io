@@ -73,7 +73,7 @@ plugins:
 
 author:
   name   : "Jacques Maeda"
-  avatar : "/assets/images/LinkedIn-profile.jpeg"
+  avatar : "/assets/images/jm-avatar.svg"
   bio    : "Dad, Brazilian-born Japanese, Melbourne-based, Computer Scientist."
   links:
     - label: "LinkedIn"
