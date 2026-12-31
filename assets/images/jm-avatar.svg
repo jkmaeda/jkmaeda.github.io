@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JM monogram">
+  <rect width="512" height="512" fill="#17324A"/>
+  <g transform="translate(43 0)" fill="none" stroke="#fff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 160 186 V 283 C 160 315 146 333 117 333 C 94 333 79 318 76 295"/>
+    <path d="M 211 332 V 185 L 280 271 L 349 185 V 332"/>
+  </g>
+</svg>
